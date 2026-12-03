@@ -78,8 +78,8 @@ Esta tabla te ahorra la mayoría de las dudas del examen:
 | "división entera", "cuántos caben", "cociente" | operador `/` entre dos `int` |
 | "residuo", "lo que sobra", "es divisible", "es múltiplo", "par/impar" | operador `%` |
 | "si…, si no…" / "indica si es X o Y" | `if (...) { } else { }` |
-| "mientras…" | la condición del ciclo se escribe **tal cual** |
-| "**hasta que**…" | la condición del ciclo se escribe **al revés** (ver tema 3) |
+| "mientras…" | la condición del ciclo se escribe **while(condicion){}** |
+| "**hasta que**…" | la condición del ciclo se escribe **do{..}while(condicion);** (ver tema 3) |
 | "valor centinela", "termina al capturar 0" | un ciclo que se detiene con un valor especial |
 | "vuelve a pedir", "valida", "repite el menú" | casi siempre un `do..while` |
 | "del 1 al n", "n veces", "cada uno de los elementos" | casi siempre un `for` |
